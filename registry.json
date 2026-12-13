@@ -39,23 +39,20 @@
       "kind": "screensaver",
       "id": "winterlight",
       "repo": "Bigdazza18/glasshouse-winterlight",
-      "tag": "v1.0.1",
-      "downloadUrl": "https://github.com/Bigdazza18/glasshouse-winterlight/releases/download/v1.0.1/Winterlight-1.0.1.zip",
-      "sha256": "274b4caf63a174efba10addd85931149258030ffed8364dd5ddc387ee27f1942",
+      "tag": "v1.0.2",
+      "downloadUrl": "https://github.com/Bigdazza18/glasshouse-winterlight/releases/download/v1.0.2/Winterlight-1.0.2.zip",
+      "sha256": "d598dc707cef94d20673d9ece4db671cd34e08cabe511ee2a2f99e4ae28d0915",
       "author": "Bigdazza18",
       "license": "MIT",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": {
         "en": "Winterlight"
       },
       "description": {
         "en": "A Christmas night in a snowy mountain village. Follow two playful penguins from the sparkling fir to the ice rink, the midnight express and a moonlit sleigh ride."
       },
-      "previewUrl": "https://raw.githubusercontent.com/Bigdazza18/glasshouse-winterlight/v1.0.1/winterlight/preview.jpg",
-      "size": 1538296,
-      "requires": {
-        "webos": 5
-      }
+      "previewUrl": "https://raw.githubusercontent.com/Bigdazza18/glasshouse-winterlight/v1.0.2/winterlight/preview.jpg",
+      "size": 3102358
     },
     {
       "kind": "nosignal",
